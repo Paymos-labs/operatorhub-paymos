@@ -1,0 +1,14 @@
+# Go build artifacts
+/bin/
+/dist/
+paymos-webhook-operator
+*.exe
+*.test
+*.out
+coverage.txt
+
+# Editor / OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
